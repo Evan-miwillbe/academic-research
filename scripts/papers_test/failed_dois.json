@@ -1,0 +1,22 @@
+[
+  {
+    "doi": "10.1371/journal.pone.0123456",
+    "error": "pdf_not_found",
+    "mirror": "https://sci-hub.ru"
+  },
+  {
+    "doi": "10.1038/s41586-023-06221-2",
+    "error": "pdf_not_found",
+    "mirror": "https://sci-hub.ru"
+  },
+  {
+    "doi": "10.9999/invalid.doi.test",
+    "error": "pdf_not_found",
+    "mirror": "https://sci-hub.ru"
+  },
+  {
+    "doi": "10.1007/s00125-023-05934-3",
+    "error": "pdf_not_found",
+    "mirror": "https://sci-hub.ru"
+  }
+]
