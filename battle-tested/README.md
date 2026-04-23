@@ -95,7 +95,10 @@ curl "http://localhost:3456/info?target=xxx"
 
 ## 📖 详细文档
 
-见 `DOWNLOAD_STRATEGIES.md`
+- **[DOWNLOAD_STRATEGIES.md](DOWNLOAD_STRATEGIES.md)** - 下载策略对比与选择指南
+- **[DATA_SOURCE_IMPLEMENTATION.md](DATA_SOURCE_IMPLEMENTATION.md)** - 9大数据源完整实现指南
+- **[CDP_PROXY_FIX.md](CDP_PROXY_FIX.md)** - CDP Proxy参数修复文档
+- **[LITERATURE_REVIEW_WORKFLOW.md](LITERATURE_REVIEW_WORKFLOW.md)** - 文献综述完整工作流
 
 ---
 
@@ -111,7 +114,13 @@ curl "http://localhost:3456/info?target=xxx"
 
 ## 🔄 更新日志
 
-- **2026-04-23**：初始版本
+- **2026-04-23 v2.0**：完整数据源实现
+  - 新增DATA_SOURCE_IMPLEMENTATION.md（9大数据源完整实现）
+  - 新增LITERATURE_REVIEW_WORKFLOW.md（完整工作流验证）
+  - 完成CPU与绿色金融配置效率文献综述（8000字）
+  - 验证Multi-Agent协作模式（6个Agent并行）
+  
+- **2026-04-23 v1.0**：初始版本
   - 实战验证162篇论文下载
   - 发现CDP Proxy /navigate接口故障
   - 确认API方法极限（18%成功率）

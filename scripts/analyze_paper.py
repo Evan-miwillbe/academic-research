@@ -328,7 +328,7 @@ def generate_note_template(
         "",
         "*Free-form notes and thoughts.*",
         "",
-    ]
+    ])
 
     return filename, "\n".join(frontmatter + sections)
 
